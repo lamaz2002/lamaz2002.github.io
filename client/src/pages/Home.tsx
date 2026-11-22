@@ -1,25 +1,35 @@
-import { Button } from "@/components/ui/button";
-import { Loader2 } from "lucide-react";
-import { Streamdown } from 'streamdown';
+import { SiteHeader } from "@/components/SiteHeader";
+import { About } from "@/sections/About";
+import { Contact } from "@/sections/Contact";
+import { Education } from "@/sections/Education";
+import { Experience } from "@/sections/Experience";
+import { Footer } from "@/sections/Footer";
+import { Hero } from "@/sections/Hero";
+import { Projects } from "@/sections/Projects";
+import { Skills } from "@/sections/Skills";
+import { Stories } from "@/sections/Stories";
+import { useSite } from "@/contexts/SiteContext";
 
-/**
- * All content in this page are only for example, replace with your own feature implementation
- * When building pages, remember your instructions in Frontend Workflow, Frontend Best Practices, Design Guide and Common Pitfalls
- */
 export default function Home() {
-  // If theme is switchable in App.tsx, we can implement theme toggling like this:
-  // const { theme, toggleTheme } = useTheme();
+  const { content } = useSite();
 
   return (
-    <div className="min-h-screen flex flex-col">
-      <main>
-        {/* Example: lucide-react for icons */}
-        <Loader2 className="animate-spin" />
-        Example Page
-        {/* Example: Streamdown for markdown rendering */}
-        <Streamdown>Any **markdown** content</Streamdown>
-        <Button variant="default">Example Button</Button>
+    <div className="flex min-h-screen flex-col">
+      <a className="skip-link" href="#main">
+        {content.ui.skip}
+      </a>
+      <SiteHeader />
+      <main id="main" className="flex-1">
+        <Hero />
+        <About />
+        <Projects />
+        <Stories />
+        <Experience />
+        <Skills />
+        <Education />
+        <Contact />
       </main>
+      <Footer />
     </div>
   );
 }
