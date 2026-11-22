@@ -18,6 +18,7 @@ const ar = {
     { id: "home", label: "البداية" },
     { id: "about", label: "نبذة" },
     { id: "projects", label: "مشاريع" },
+    { id: "software", label: "برمجيات حديثة" },
     { id: "experience", label: "خبرة" },
     { id: "skills", label: "مهارات" },
     { id: "education", label: "شهادات" },
@@ -71,7 +72,12 @@ const ar = {
       "أرسم UML كأنها لوحة، وأقرأ مخطط تدفق البيانات كأنه خريطة.",
       "أدرس حاليًا SQL وPower BI… نعم، أنا أستمتع بالجداول.",
     ],
-    screenLines: ["> تحليل المتطلبات", "> رسم UML", "> توثيق DFD", "> اختبار الرحلة"],
+    screenLines: [
+      "> تحليل المتطلبات",
+      "> رسم UML",
+      "> توثيق DFD",
+      "> اختبار الرحلة",
+    ],
   },
   about: {
     kicker: "الملف الشخصي",
@@ -163,6 +169,33 @@ const ar = {
       },
     ],
   },
+  softwareProjects: {
+    kicker: "منطقة العمل القادمة",
+    heading: "مشاريع برمجية حديثة",
+    sub: "مساحة مؤقتة لمشاريع برمجية جديدة — ستُملأ بالتفاصيل والروابط قريبًا.",
+    aside: "قيد الإضافة",
+    items: [
+      {
+        title: "مشروع برمجي جديد",
+        status: "بانتظار التفاصيل",
+        description: "أضيفي هنا وصفًا مختصرًا للمشكلة والحل والنتيجة.",
+        tags: ["التقنيات", "الدور", "الرابط"],
+      },
+      {
+        title: "تطبيق أو أداة قادمة",
+        status: "مسودة",
+        description: "بطاقة جاهزة لاستقبال مشروع حديث من أعمال لمى البرمجية.",
+        tags: ["Frontend", "Backend", "UX"],
+      },
+      {
+        title: "مختبر التجارب",
+        status: "قيد التحديث",
+        description:
+          "مكان مناسب لتوثيق تجربة تقنية أو نموذج أولي أو مساهمة مفتوحة المصدر.",
+        tags: ["Prototype", "Case study", "GitHub"],
+      },
+    ],
+  },
   stories: {
     kicker: "سجل المهام",
     heading: "قصص المستخدم التسع — FinWise",
@@ -201,7 +234,8 @@ const ar = {
       },
       {
         text: "أريد تقريرًا أسبوعيًا لدخلي ومصروفاتي، حتى أراجع عاداتي قصيرة المدى.",
-        acceptance: "يعرض إجمالي الدخل وإجمالي المصروفات وأكثر فئة إنفاقًا في الأسبوع.",
+        acceptance:
+          "يعرض إجمالي الدخل وإجمالي المصروفات وأكثر فئة إنفاقًا في الأسبوع.",
       },
       {
         text: "أريد تقريرًا شهريًا يقارن إنفاقي بميزانيتي، حتى أخطط للشهر القادم.",
@@ -253,28 +287,49 @@ const ar = {
         name: "النمذجة",
         icon: "modeling",
         blurb: "رسم النظام قبل بنائه حتى يراه الجميع بالصورة نفسها.",
-        items: ["UML: حالة الاستخدام", "UML: النشاط", "UML: التتابع", "مخططات تدفق البيانات", "نمذجة سير العمل"],
+        items: [
+          "UML: حالة الاستخدام",
+          "UML: النشاط",
+          "UML: التتابع",
+          "مخططات تدفق البيانات",
+          "نمذجة سير العمل",
+        ],
       },
       {
         id: "data",
         name: "البيانات",
         icon: "data",
         blurb: "أساس متين في قواعد البيانات، وتعلّم مستمر.",
-        items: ["SQL (معتمدة من Oracle)", "أساسيات قواعد البيانات", "التحقق من البيانات", "أدرس حاليًا SQL وPower BI"],
+        items: [
+          "SQL (معتمدة من Oracle)",
+          "أساسيات قواعد البيانات",
+          "التحقق من البيانات",
+          "أدرس حاليًا SQL وPower BI",
+        ],
       },
       {
         id: "ux",
         name: "أبحاث تجربة المستخدم",
         icon: "ux",
         blurb: "الاستماع للمستخدم قبل رسم أي واجهة.",
-        items: ["تصميم الاستبيانات", "اختبار قابلية الاستخدام", "Figma", "Justinmind"],
+        items: [
+          "تصميم الاستبيانات",
+          "اختبار قابلية الاستخدام",
+          "Figma",
+          "Justinmind",
+        ],
       },
       {
         id: "testing",
         name: "الاختبار واستكشاف الأخطاء",
         icon: "testing",
         blurb: "لا أكتفي بأن الشيء يعمل؛ أتحقق من أنه يعمل جيدًا للجميع.",
-        items: ["تدقيق الأداء", "تدقيق الأمان", "إمكانية الوصول", "تصحيح الأخطاء في PHP وPython"],
+        items: [
+          "تدقيق الأداء",
+          "تدقيق الأمان",
+          "إمكانية الوصول",
+          "تصحيح الأخطاء في PHP وPython",
+        ],
       },
     ],
   },
@@ -291,11 +346,27 @@ const ar = {
     certsTitle: "الشهادات المهنية",
     certsCount: "7 شهادات",
     certs: [
-      { name: "Microsoft Azure AI Fundamentals (AI-900)", issuer: "Microsoft", year: "2026" },
-      { name: "Elevate: Women Empowerment in AI", issuer: "UNESCO ICAIRE مع Microsoft", year: "2025" },
+      {
+        name: "Microsoft Azure AI Fundamentals (AI-900)",
+        issuer: "Microsoft",
+        year: "2026",
+      },
+      {
+        name: "Elevate: Women Empowerment in AI",
+        issuer: "UNESCO ICAIRE مع Microsoft",
+        year: "2025",
+      },
       { name: "GRC", issuer: "مؤسسة مسك", year: "2025" },
-      { name: "Cybersecurity Fundamentals", issuer: "IBM SkillsBuild", year: "2024" },
-      { name: "Fundamentals of AI", issuer: "SDAIA مع Microsoft", year: "2024" },
+      {
+        name: "Cybersecurity Fundamentals",
+        issuer: "IBM SkillsBuild",
+        year: "2024",
+      },
+      {
+        name: "Fundamentals of AI",
+        issuer: "SDAIA مع Microsoft",
+        year: "2024",
+      },
       { name: "CCNA: Introduction to Networks", issuer: "Cisco", year: "2022" },
       { name: "Oracle SQL Foundation", issuer: "Oracle", year: "2021" },
     ],
@@ -336,6 +407,7 @@ const en: Content = {
     { id: "home", label: "Start" },
     { id: "about", label: "About" },
     { id: "projects", label: "Projects" },
+    { id: "software", label: "Modern builds" },
     { id: "experience", label: "Experience" },
     { id: "skills", label: "Skills" },
     { id: "education", label: "Certs" },
@@ -389,7 +461,12 @@ const en: Content = {
       "I draw UML like a canvas and read a data-flow diagram like a map.",
       "Currently studying SQL and Power BI… yes, I enjoy tables.",
     ],
-    screenLines: ["> requirements", "> UML model", "> DFD doc", "> user journey"],
+    screenLines: [
+      "> requirements",
+      "> UML model",
+      "> DFD doc",
+      "> user journey",
+    ],
   },
   about: {
     kicker: "Profile",
@@ -481,6 +558,35 @@ const en: Content = {
       },
     ],
   },
+  softwareProjects: {
+    kicker: "NEXT WORKSPACE",
+    heading: "Modern software projects",
+    sub: "A temporary space for new software projects — details and links will be added soon.",
+    aside: "COMING SOON",
+    items: [
+      {
+        title: "New software project",
+        status: "Details pending",
+        description:
+          "Add a short description of the problem, solution, and outcome here.",
+        tags: ["Stack", "Role", "Link"],
+      },
+      {
+        title: "Upcoming app or tool",
+        status: "Draft",
+        description:
+          "A ready-to-fill card for one of Lama's modern software builds.",
+        tags: ["Frontend", "Backend", "UX"],
+      },
+      {
+        title: "Experiment lab",
+        status: "Being updated",
+        description:
+          "A place to document a technical experiment, prototype, or open-source contribution.",
+        tags: ["Prototype", "Case study", "GitHub"],
+      },
+    ],
+  },
   stories: {
     kicker: "Quest log",
     heading: "The 9 user stories — FinWise",
@@ -491,7 +597,8 @@ const en: Content = {
     items: [
       {
         text: "As a user, I want to record an expense with amount, category and date, so that I can track where my money goes.",
-        acceptance: "All three fields are required, and the expense appears in the log right after saving.",
+        acceptance:
+          "All three fields are required, and the expense appears in the log right after saving.",
       },
       {
         text: "As a user, I want to set a monthly budget per category, so that I can control my spending.",
@@ -507,23 +614,28 @@ const en: Content = {
       },
       {
         text: "As a user, I want to record my income sources and amounts, so that I can see my balance accurately.",
-        acceptance: "I enter amount, source and date, and the balance updates right away.",
+        acceptance:
+          "I enter amount, source and date, and the balance updates right away.",
       },
       {
         text: "As a user, I want to set a savings goal with a target amount and deadline, so that I can save toward something specific.",
-        acceptance: "I enter a name, amount and date, and see the amount remaining.",
+        acceptance:
+          "I enter a name, amount and date, and see the amount remaining.",
       },
       {
         text: "As a user, I want to see my progress toward each savings goal, so that I stay motivated.",
-        acceptance: "A completion percentage shows and updates when I add money.",
+        acceptance:
+          "A completion percentage shows and updates when I add money.",
       },
       {
         text: "As a user, I want a weekly report of my income and expenses, so that I can review my short-term habits.",
-        acceptance: "It shows total income, total expenses and the top spending category of the week.",
+        acceptance:
+          "It shows total income, total expenses and the top spending category of the week.",
       },
       {
         text: "As a user, I want a monthly report comparing my spending to my budget, so that I can plan the next month.",
-        acceptance: "It compares actual spending with the budget for each category.",
+        acceptance:
+          "It compares actual spending with the budget for each category.",
       },
     ],
   },
@@ -556,7 +668,8 @@ const en: Content = {
         id: "analysis",
         name: "Systems analysis",
         icon: "analysis",
-        blurb: "Turning a need into a written requirement the team can build on.",
+        blurb:
+          "Turning a need into a written requirement the team can build on.",
         items: [
           "Requirements analysis",
           "Functional requirements documentation",
@@ -570,15 +683,27 @@ const en: Content = {
         id: "modeling",
         name: "Modeling",
         icon: "modeling",
-        blurb: "Drawing the system before building it, so everyone sees the same picture.",
-        items: ["UML: use case", "UML: activity", "UML: sequence", "Data flow diagrams", "Workflow modeling"],
+        blurb:
+          "Drawing the system before building it, so everyone sees the same picture.",
+        items: [
+          "UML: use case",
+          "UML: activity",
+          "UML: sequence",
+          "Data flow diagrams",
+          "Workflow modeling",
+        ],
       },
       {
         id: "data",
         name: "Data",
         icon: "data",
         blurb: "A solid database foundation, still learning every week.",
-        items: ["SQL (Oracle certified)", "Database fundamentals", "Data validation", "Currently studying SQL & Power BI"],
+        items: [
+          "SQL (Oracle certified)",
+          "Database fundamentals",
+          "Data validation",
+          "Currently studying SQL & Power BI",
+        ],
       },
       {
         id: "ux",
@@ -592,7 +717,12 @@ const en: Content = {
         name: "Testing & troubleshooting",
         icon: "testing",
         blurb: "Not just that it works — that it works well for everyone.",
-        items: ["Performance audits", "Security audits", "Accessibility", "Debugging in PHP & Python"],
+        items: [
+          "Performance audits",
+          "Security audits",
+          "Accessibility",
+          "Debugging in PHP & Python",
+        ],
       },
     ],
   },
@@ -609,11 +739,27 @@ const en: Content = {
     certsTitle: "Professional certificates",
     certsCount: "7 certificates",
     certs: [
-      { name: "Microsoft Azure AI Fundamentals (AI-900)", issuer: "Microsoft", year: "2026" },
-      { name: "Elevate: Women Empowerment in AI", issuer: "UNESCO ICAIRE with Microsoft", year: "2025" },
+      {
+        name: "Microsoft Azure AI Fundamentals (AI-900)",
+        issuer: "Microsoft",
+        year: "2026",
+      },
+      {
+        name: "Elevate: Women Empowerment in AI",
+        issuer: "UNESCO ICAIRE with Microsoft",
+        year: "2025",
+      },
       { name: "GRC", issuer: "Misk Foundation", year: "2025" },
-      { name: "Cybersecurity Fundamentals", issuer: "IBM SkillsBuild", year: "2024" },
-      { name: "Fundamentals of AI", issuer: "SDAIA with Microsoft", year: "2024" },
+      {
+        name: "Cybersecurity Fundamentals",
+        issuer: "IBM SkillsBuild",
+        year: "2024",
+      },
+      {
+        name: "Fundamentals of AI",
+        issuer: "SDAIA with Microsoft",
+        year: "2024",
+      },
       { name: "CCNA: Introduction to Networks", issuer: "Cisco", year: "2022" },
       { name: "Oracle SQL Foundation", issuer: "Oracle", year: "2021" },
     ],

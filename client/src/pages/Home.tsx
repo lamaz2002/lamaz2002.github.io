@@ -7,6 +7,7 @@ import { Footer } from "@/sections/Footer";
 import { Hero } from "@/sections/Hero";
 import { Projects } from "@/sections/Projects";
 import { Skills } from "@/sections/Skills";
+import { SoftwareProjects } from "@/sections/SoftwareProjects";
 import { Stories } from "@/sections/Stories";
 import { useSite } from "@/contexts/SiteContext";
 
@@ -23,6 +24,7 @@ export default function Home() {
         <Hero />
         <About />
         <Projects />
+        <SoftwareProjects />
         <Stories />
         <Experience />
         <Skills />

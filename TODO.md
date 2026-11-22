@@ -46,3 +46,7 @@ Approved Blueprint scope (Arabic-first, playful pixel-character identity).
 - [x] Optional WebAudio blips with a persistent sound toggle.
 - [x] Character style switcher (scarf / hair) with persistence.
 - [x] Copy-email micro-interaction, scroll reveal, sticky section-aware header.
+
+## 11. Modern software projects placeholder
+- [x] Added bilingual “Modern software projects” section with three fillable pixel cards.
+- [x] Added the section to the responsive navigation and preserved RTL/LTR switching.
