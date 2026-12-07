@@ -17,6 +17,7 @@ const ar = {
   nav: [
     { id: "home", label: "البداية" },
     { id: "about", label: "نبذة" },
+    { id: "ux-product", label: "UX Research" },
     { id: "projects", label: "مشاريع" },
     { id: "software", label: "برمجيات حديثة" },
     { id: "experience", label: "خبرة" },
@@ -103,6 +104,68 @@ const ar = {
     quote:
       "أقوى أداة أملكها كلمة واحدة: «لماذا؟» أسألها حتى يصبح المتطلب واضحًا.",
   },
+  uxProduct: {
+    kicker: "مسار مهني ثانٍ",
+    heading: "UX Research | AI Product",
+    sub: "أبحث في احتياج المستخدم، وأحوّل الرؤى إلى قرارات منتج أكثر وضوحًا وثقة.",
+    role: "UX Researcher | AI Products",
+    positioning:
+      "مسار يجمع بين أبحاث المستخدم، تقييم التجربة، تصميم المنتج، وفهم مخاطر الذكاء الاصطناعي لبناء تجارب مفيدة وقابلة للتقييم.",
+    focus: [
+      {
+        title: "أبحاث المستخدم والتقييم",
+        icon: "cursor",
+        description: "أبدأ من المشكلة لا من الحل، وأستخدم البحث لفهم الاحتياج والتحقق من وضوح التجربة.",
+        items: ["تصميم الاستبيانات", "اختبار قابلية الاستخدام", "تأطير المشكلة", "مقاييس النجاح"],
+      },
+      {
+        title: "منتجات الذكاء الاصطناعي",
+        icon: "sparkle",
+        description: "أفكر في الثقة والمصادر والمحتوى المخترع عند تصميم تجربة تعتمد على الذكاء الاصطناعي.",
+        items: ["تقييم مخاطر الذكاء الاصطناعي", "ثقة المستخدم", "Product Discovery", "AI-assisted prototyping"],
+      },
+      {
+        title: "تصميم الرحلة والنمذجة",
+        icon: "nodes",
+        description: "أحوّل الرؤى إلى رحلة واضحة وشاشات يمكن اختبارها وبناؤها.",
+        items: ["تصميم رحلة المستخدم", "Figma", "Justinmind", "Flutter Prototyping"],
+      },
+      {
+        title: "تحويل البحث إلى منتج",
+        icon: "chart",
+        description: "أربط نتائج البحث بالمتطلبات والقرارات ومخرجات النسخة الأولى.",
+        items: ["تحليل المتطلبات", "قصص المستخدم", "معايير القبول", "تصميم الهوية"],
+      },
+    ],
+    evidenceTitle: "أدلة من المشاريع",
+    evidence: [
+      {
+        title: "وضوح — Wudooh",
+        meta: "مشروع فردي · هاكثون نمكّن للذكاء الاصطناعي",
+        description:
+          "اكتشفت مشكلة الخريجين، أجريت نقاشات شبه استبيانية، حللت إعلانات وظيفية، وصممت رحلة تطبيق تقيس الجاهزية لوظيفة محددة.",
+        tags: ["Research", "AI Product", "MVP"],
+      },
+      {
+        title: "CaringHands",
+        meta: "أبحاث تجربة مستخدم · مايو 2023",
+        description:
+          "صممت ونفذت استبيانًا لطالبات الجامعة، وأجريت جلسات اختبار قابلية الاستخدام، ثم طبقت النتائج على تحسينات متكررة.",
+        tags: ["Survey", "Usability", "Figma"],
+      },
+      {
+        title: "User Experience with AI Agents",
+        meta: "دراسة استبيان · قيد التنفيذ",
+        description:
+          "أصمم دراسة استبيان بأسئلة مفتوحة عن توقعات المستخدمين وثقتهم وطريقة مراجعتهم للمخرجات عند استخدام وكلاء الذكاء الاصطناعي.",
+        tags: ["AI Agents", "Trust", "Open-ended research"],
+      },
+    ],
+    note:
+      "هذا المسار المهني يكمّل خبرتي في تحليل الأنظمة: أفهم المستخدم أولًا، ثم أوثق ما يحتاجه المنتج والفريق.",
+    cta: "استكشف مشروع وضوح",
+    ctaHref: "#software",
+  },
   projects: {
     kicker: "أرشيف المشاريع",
     heading: "مشاريع مختارة",
@@ -170,22 +233,97 @@ const ar = {
     ],
   },
   softwareProjects: {
-    kicker: "منطقة العمل القادمة",
+    kicker: "ملف مشروع جديد",
     heading: "مشاريع برمجية حديثة",
-    sub: "مساحة مؤقتة لمشاريع برمجية جديدة — ستُملأ بالتفاصيل والروابط قريبًا.",
-    aside: "قيد الإضافة",
+    sub: "تجارب أبدأ فيها من المشكلة، ثم أحولها إلى رحلة منتج قابلة للتجربة.",
+    aside: "ملف وضوح",
     items: [
       {
-        title: "مشروع برمجي جديد",
-        status: "بانتظار التفاصيل",
-        description: "أضيفي هنا وصفًا مختصرًا للمشكلة والحل والنتيجة.",
-        tags: ["التقنيات", "الدور", "الرابط"],
+        title: "وضوح — Wudooh",
+        status: "هاكثون نمكّن للذكاء الاصطناعي",
+        description:
+          "تطبيق ويب عربي يساعد الخريج الجديد على معرفة جاهزيته لوظيفة محددة، وفهم فجواته المهارية، والحصول على خطة عملية لسدها.",
+        tags: ["AI Product", "UX Research", "MVP", "Lovable"],
+        accent: "teal",
+        icon: "nodes",
+        liveUrl: "https://design-role-compass.lovable.app",
+        githubUrl: "https://github.com/lamaz2002/Wudooh-final-App",
+        liveLabel: "جرّبي التطبيق",
+        githubLabel: "عرض GitHub",
+        caseStudyCta: "اقرأ دراسة الحالة",
+        caseStudy: {
+          title: "وضوح — Wudooh",
+          subtitle: "تطبيق يعرّف الخريج جاهزيته لوظيفة محددة",
+          meta: [
+            { label: "الدور", value: "صاحبة المشروع: الفكرة، المتطلبات، التجربة، الهوية، والنسخة الأولى" },
+            { label: "الفترة", value: "نوفمبر – ديسمبر 2026" },
+            { label: "النوع", value: "مشروع فردي في هاكثون نمكّن للذكاء الاصطناعي" },
+          ],
+          intro:
+            "وضوح تطبيق عربي سهل يحاول استبدال التخمين بإجابة عملية: هل أنا جاهز لهذه الوظيفة بالذات؟ يبدأ المستخدم باختيار مسمى وظيفي ورفع سيرته، ثم يخوض اختبارًا قصيرًا يحصل بعده على نتيجة وفجوات وخطة تالية.",
+          sections: [
+            {
+              heading: "فهم المشكلة",
+              paragraphs: [
+                "الخريج الجديد يقدّم على وظائف كثيرة، ويعدّل سيرته الذاتية لكل مسمى، ويلتحق بدورات بالتخمين دون أن يعرف ما الذي ينقصه للوظيفة المستهدفة.",
+                "أجريت نقاشات شبه استبيانية غير رسمية مع 5 خريجات. قالت 3 منهن إنهن لا يعرفن المهارات المطلوبة للمسمى الذي يستهدفنه، وذكرت خريجتان أنهما لم تحصلا على وظيفة رغم التقديم ولم يصلهما رد واضح.",
+              ],
+              bullets: [
+                "في تجربة على 300 طلب من خريجين جدد، لم يصل رد على قرابة 90% منها.",
+                "الملاحظات مبنية على تجربة ومحادثات، وليست دراسة رسمية.",
+              ],
+            },
+            {
+              heading: "تعريف الحل والمتطلبات",
+              paragraphs: [
+                "اخترت أربعة مسميات أملك معرفة كافية بها لبناء أسئلة مرتبطة بمهاراتها: UX Research، وUI/UX Designer، وProduct Designer، وUI Designer.",
+                "حللت من 2 إلى 3 إعلانات أو أوصاف وظيفية لكل مسمى، واستخرجت المهارات والمتطلبات المتكررة كأساس للاختبار.",
+              ],
+              bullets: [
+                "اختبار من 10 أسئلة بالنقر، يقيس معرفة المستخدم بأربع مهارات لكل مسمى، بسؤالين لكل مهارة.",
+                "النتيجة تجمع بين الإجابات الصحيحة وتحليل السيرة الذاتية مقارنة بمتطلبات الوظيفة.",
+                "يعرض التطبيق نسبة جاهزية عامة ودرجة لكل مهارة، ثم يوضح المهارات المتقنة والفجوات ومصادر أو خطوات مقترحة لسدها.",
+              ],
+            },
+            {
+              heading: "رحلة المستخدم",
+              paragraphs: [],
+              bullets: [
+                "اختيار مسمى وظيفي من أربعة مسميات ورفع السيرة الذاتية بصيغة PDF.",
+                "الإجابة عن اختبار قصير يتغير حسب المسمى الوظيفي.",
+                "قراءة مؤشر الجاهزية العام ودرجات المهارات.",
+                "تحميل خطة سد الفجوات بصيغة PDF.",
+              ],
+            },
+            {
+              heading: "قرارات التصميم والثقة بالذكاء الاصطناعي",
+              paragraphs: [
+                "أثناء التجربة الذاتية اكتشفت خطأً في اسم أحد المصادر، فصححته وأضفت روابط مباشرة قابلة للنقر حتى يستطيع المستخدم الوصول إلى المصدر والتحقق منه.",
+                "فصلت خطة سد الفجوات عن نتيجة التحليل لأن التصميم الأول جمعهما في صفحة طويلة. كما أجلت المساعد الذكي لنسخة لاحقة، وحددت أربعة مسميات فقط لأن كل مسمى يحتاج أسئلة وقاعدة بيانات وخادمًا مناسبًا.",
+              ],
+              bullets: [
+                "وضعت تعليمات صريحة تمنع الذكاء الاصطناعي من اختراع مهارات أو مصادر لم أطلبها.",
+                "اخترت الروابط والمصادر وتحققت منها بنفسي بدل ترك الذكاء الاصطناعي يؤلفها.",
+              ],
+            },
+          ],
+          nextStep:
+            "الخطوة التالية هي اختبار التطبيق مع 3 إلى 5 خريجين لقياس الإكمال والثقة بالنتيجة، وسؤالهم عما إذا ظهر لهم شيء غير حقيقي.",
+        },
       },
       {
         title: "تطبيق أو أداة قادمة",
         status: "مسودة",
         description: "بطاقة جاهزة لاستقبال مشروع حديث من أعمال لمى البرمجية.",
         tags: ["Frontend", "Backend", "UX"],
+        accent: "coral",
+        icon: "bolt",
+        liveUrl: "",
+        githubUrl: "",
+        liveLabel: "",
+        githubLabel: "",
+        caseStudyCta: "",
+        caseStudy: null,
       },
       {
         title: "مختبر التجارب",
@@ -193,6 +331,14 @@ const ar = {
         description:
           "مكان مناسب لتوثيق تجربة تقنية أو نموذج أولي أو مساهمة مفتوحة المصدر.",
         tags: ["Prototype", "Case study", "GitHub"],
+        accent: "lilac",
+        icon: "bug",
+        liveUrl: "",
+        githubUrl: "",
+        liveLabel: "",
+        githubLabel: "",
+        caseStudyCta: "",
+        caseStudy: null,
       },
     ],
   },
@@ -406,6 +552,7 @@ const en: Content = {
   nav: [
     { id: "home", label: "Start" },
     { id: "about", label: "About" },
+    { id: "ux-product", label: "UX Research" },
     { id: "projects", label: "Projects" },
     { id: "software", label: "Modern builds" },
     { id: "experience", label: "Experience" },
@@ -492,6 +639,68 @@ const en: Content = {
     quote:
       "My strongest tool is one word: why. I keep asking until the requirement is clear.",
   },
+  uxProduct: {
+    kicker: "SECOND CAREER TRACK",
+    heading: "UX Research | AI Product",
+    sub: "I study user needs and turn insights into clearer, more trustworthy product decisions.",
+    role: "UX Researcher | AI Products",
+    positioning:
+      "A track combining user research, experience evaluation, product design, and AI risk thinking to build useful products that can be tested.",
+    focus: [
+      {
+        title: "User research & evaluation",
+        icon: "cursor",
+        description: "I start with the problem, using research to understand needs and check whether the experience is clear.",
+        items: ["Survey design", "Usability testing", "Problem framing", "Success metrics"],
+      },
+      {
+        title: "AI products",
+        icon: "sparkle",
+        description: "I think about trust, sources, and invented content when designing AI-enabled experiences.",
+        items: ["AI risk assessment", "User trust", "Product discovery", "AI-assisted prototyping"],
+      },
+      {
+        title: "Journey & prototype design",
+        icon: "nodes",
+        description: "I turn research insights into a clear journey and screens that can be tested and built.",
+        items: ["User journey design", "Figma", "Justinmind", "Flutter prototyping"],
+      },
+      {
+        title: "From research to product",
+        icon: "chart",
+        description: "I connect research findings to requirements, decisions, and first-version deliverables.",
+        items: ["Requirements analysis", "User stories", "Acceptance criteria", "Brand identity"],
+      },
+    ],
+    evidenceTitle: "Evidence from my projects",
+    evidence: [
+      {
+        title: "Wudooh — وضوح",
+        meta: "Solo project · Nmkkn AI Hackathon",
+        description:
+          "Framed a graduate problem, ran informal survey-like conversations, analyzed job ads, and designed a journey that measures readiness for a specific job.",
+        tags: ["Research", "AI Product", "MVP"],
+      },
+      {
+        title: "CaringHands",
+        meta: "UX research · May 2023",
+        description:
+          "Designed and ran a survey for university students, conducted usability sessions, and applied the findings to iterative improvements.",
+        tags: ["Survey", "Usability", "Figma"],
+      },
+      {
+        title: "User Experience with AI Agents",
+        meta: "Survey study · In progress",
+        description:
+          "Designing a survey with open-ended questions about expectations, trust, and review habits when people use AI agents.",
+        tags: ["AI agents", "Trust", "Open-ended research"],
+      },
+    ],
+    note:
+      "This track complements my systems analysis background: I understand the user first, then document what the product and team need.",
+    cta: "Explore Wudooh",
+    ctaHref: "#software",
+  },
   projects: {
     kicker: "Project archive",
     heading: "Selected projects",
@@ -559,17 +768,83 @@ const en: Content = {
     ],
   },
   softwareProjects: {
-    kicker: "NEXT WORKSPACE",
+    kicker: "NEW PROJECT FILE",
     heading: "Modern software projects",
-    sub: "A temporary space for new software projects — details and links will be added soon.",
-    aside: "COMING SOON",
+    sub: "Experiments that start with a problem and become a product journey you can try.",
+    aside: "WUDOOH FILE",
     items: [
       {
-        title: "New software project",
-        status: "Details pending",
+        title: "Wudooh — وضوح",
+        status: "Nmkkn AI Hackathon",
         description:
-          "Add a short description of the problem, solution, and outcome here.",
-        tags: ["Stack", "Role", "Link"],
+          "An Arabic web app that helps fresh graduates understand their readiness for a specific job, identify skill gaps, and get a practical plan to close them.",
+        tags: ["AI Product", "UX Research", "MVP", "Lovable"],
+        accent: "teal",
+        icon: "nodes",
+        liveUrl: "https://design-role-compass.lovable.app",
+        githubUrl: "https://github.com/lamaz2002/Wudooh-final-App",
+        liveLabel: "Try the app",
+        githubLabel: "View GitHub",
+        caseStudyCta: "Read the case study",
+        caseStudy: {
+          title: "Wudooh — وضوح",
+          subtitle: "An app that tells graduates how ready they are for a specific job",
+          meta: [
+            { label: "Role", value: "Founder: concept, requirements, experience, identity, and first version" },
+            { label: "Period", value: "Nov – Dec 2026" },
+            { label: "Type", value: "Solo project in the Nmkkn AI Hackathon" },
+          ],
+          intro:
+            "Wudooh is a simple Arabic app built around one practical question: am I ready for this exact job? A user selects a job title and uploads a CV, then takes a short test and receives a readiness result, skill gaps, and a next-step plan.",
+          sections: [
+            {
+              heading: "Understanding the problem",
+              paragraphs: [
+                "Fresh graduates apply widely, rewrite their CVs for each title, and take courses by guesswork without knowing what they are missing for the job they want.",
+                "I held informal, survey-like conversations with 5 female graduates. Three said they did not know which skills were required for the title they wanted, and two had not received a job despite applying and had not received a clear response.",
+              ],
+              bullets: [
+                "In an experience involving 300 applications by fresh graduates, about 90% received no reply.",
+                "These observations come from experience and conversations, not a formal study.",
+              ],
+            },
+            {
+              heading: "Defining the solution and requirements",
+              paragraphs: [
+                "I selected four titles I know well enough to write skill-specific questions for: UX Research, UI/UX Designer, Product Designer, and UI Designer.",
+                "I analyzed 2–3 job ads or job descriptions for each title and extracted recurring skills and requirements as the basis for the test.",
+              ],
+              bullets: [
+                "A 10-question tap-to-answer test measures knowledge of four skills per title, with two questions per skill.",
+                "The result combines correct answers with CV analysis against the role requirements.",
+                "The app shows an overall readiness percentage and a score per skill, then identifies strengths, gaps, and suggested resources or steps for each gap.",
+              ],
+            },
+            {
+              heading: "User journey",
+              paragraphs: [],
+              bullets: [
+                "Choose one of four job titles and upload a CV as a PDF.",
+                "Answer a short test that changes with the selected title.",
+                "Read the overall readiness indicator and skill scores.",
+                "Download the gap-closing plan as a PDF.",
+              ],
+            },
+            {
+              heading: "Design decisions and AI trust",
+              paragraphs: [
+                "During self-testing I found an error in a source name, corrected it, and added clickable direct links so users can reach and verify the source.",
+                "I separated the gap-closing plan from the analysis result because the first design put both on one long page. I also postponed the AI assistant to a later version and limited the first release to four titles because each title needs its own questions, database, and backend.",
+              ],
+              bullets: [
+                "I added explicit instructions to prevent the AI from inventing skills or sources I did not request.",
+                "I selected and verified the links and sources myself instead of letting the AI generate them.",
+              ],
+            },
+          ],
+          nextStep:
+            "The next step is to test the app with 3–5 graduates to measure completion and trust in the result, and ask whether anything appeared invented.",
+        },
       },
       {
         title: "Upcoming app or tool",
@@ -577,6 +852,14 @@ const en: Content = {
         description:
           "A ready-to-fill card for one of Lama's modern software builds.",
         tags: ["Frontend", "Backend", "UX"],
+        accent: "coral",
+        icon: "bolt",
+        liveUrl: "",
+        githubUrl: "",
+        liveLabel: "",
+        githubLabel: "",
+        caseStudyCta: "",
+        caseStudy: null,
       },
       {
         title: "Experiment lab",
@@ -584,6 +867,14 @@ const en: Content = {
         description:
           "A place to document a technical experiment, prototype, or open-source contribution.",
         tags: ["Prototype", "Case study", "GitHub"],
+        accent: "lilac",
+        icon: "bug",
+        liveUrl: "",
+        githubUrl: "",
+        liveLabel: "",
+        githubLabel: "",
+        caseStudyCta: "",
+        caseStudy: null,
       },
     ],
   },

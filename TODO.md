@@ -11,6 +11,11 @@ Approved Blueprint scope (Arabic-first, playful pixel-character identity).
 - [x] Tells the personal/professional story: IT graduate 2025 in Riyadh, focused on requirements analysis, system modeling, user research, and AI products.
 - [x] Includes a "player card" with location, degree, focus, availability, current study (SQL, Power BI) and languages.
 
+## 2.5. UX Research | AI Product track
+- [x] Added a dedicated bilingual career-track section separating UX Research and AI Product work from the Technical Systems Analyst path.
+- [x] Added focus cards for research/evaluation, AI product risks and trust, journey/prototype design, and translating research into product requirements.
+- [x] Added evidence cards for Wudooh, CaringHands, and the in-progress AI Agents survey study.
+
 ## 3. Projects gallery
 - [x] Pixel-game style cards for: Diabetic Retinopathy Detection (capstone), FinWise (budget tracking), CaringHands (home-healthcare UX research).
 - [x] Each card shows the role, deliverables and tags, and opens a detail window.
@@ -47,6 +52,7 @@ Approved Blueprint scope (Arabic-first, playful pixel-character identity).
 - [x] Character style switcher (scarf / hair) with persistence.
 - [x] Copy-email micro-interaction, scroll reveal, sticky section-aware header.
 
-## 11. Modern software projects placeholder
-- [x] Added bilingual “Modern software projects” section with three fillable pixel cards.
+## 11. Modern software projects
+- [x] Added bilingual “Modern software projects” section with three pixel cards.
 - [x] Added the section to the responsive navigation and preserved RTL/LTR switching.
+- [x] Replaced the first placeholder with Wudooh, including live app, public GitHub repository, bilingual case-study dialog, research findings, product decisions, and next-step validation plan.

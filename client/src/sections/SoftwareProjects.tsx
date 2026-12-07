@@ -1,13 +1,20 @@
-import { PixelIcon } from "@/components/pixel/PixelIcon";
+import { useState } from "react";
+import { CaseStudyDialog, type ModernProject } from "@/components/CaseStudyDialog";
+import { PixelIcon, type PixelIconName } from "@/components/pixel/PixelIcon";
 import { Reveal } from "@/components/pixel/Reveal";
 import { SectionHeading } from "@/components/SectionHeading";
 import { useSite } from "@/contexts/SiteContext";
 
-const accents = ["coral", "teal", "lilac"] as const;
-
 export function SoftwareProjects() {
-  const { content } = useSite();
+  const { content, play } = useSite();
   const section = content.softwareProjects;
+  const [openProject, setOpenProject] = useState<ModernProject | null>(null);
+
+  const openCaseStudy = (project: ModernProject) => {
+    if (!project.caseStudy) return;
+    play("open");
+    setOpenProject(project);
+  };
 
   return (
     <section
@@ -39,7 +46,7 @@ export function SoftwareProjects() {
               <article className="px-panel-soft flex h-full flex-col overflow-hidden">
                 <div
                   className="relative flex h-[128px] items-center justify-center border-b-[3px] border-line"
-                  style={{ background: `var(--${accents[index]})` }}
+                  style={{ background: `var(--${item.accent})` }}
                 >
                   <span
                     className="font-display text-[86px] font-extrabold leading-none text-[#241C33] opacity-15"
@@ -48,10 +55,10 @@ export function SoftwareProjects() {
                     0{index + 1}
                   </span>
                   <span className="px-label absolute start-3 top-3 text-[9px] text-[#241C33]">
-                    NEW_FILE
+                    {item.caseStudy ? "WUDOOH_FILE" : "NEW_FILE"}
                   </span>
                   <PixelIcon
-                    name={index === 0 ? "nodes" : index === 1 ? "bolt" : "bug"}
+                    name={item.icon as PixelIconName}
                     size={30}
                     className="absolute bottom-3 end-3 text-[#241C33]"
                   />
@@ -66,19 +73,66 @@ export function SoftwareProjects() {
                   <p className="mt-3 text-[13.5px] leading-relaxed text-[var(--muted)]">
                     {item.description}
                   </p>
-                  <div className="mt-auto flex flex-wrap gap-1.5 pt-5">
+                  <div className="mt-4 flex flex-wrap gap-1.5">
                     {item.tags.map(tag => (
                       <span key={tag} className="tag">
                         {tag}
                       </span>
                     ))}
                   </div>
+
+                  {item.caseStudy ? (
+                    <div className="mt-auto flex flex-col gap-2 pt-5">
+                      <button
+                        type="button"
+                        className="px-btn w-full"
+                        data-variant="coral"
+                        onClick={() => openCaseStudy(item)}
+                      >
+                        <PixelIcon name="doc" size={14} />
+                        {item.caseStudyCta}
+                      </button>
+                      <div className="grid grid-cols-2 gap-2">
+                        <a
+                          className="px-btn"
+                          data-size="sm"
+                          href={item.liveUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          <PixelIcon name="arrow" size={12} />
+                          {item.liveLabel}
+                        </a>
+                        <a
+                          className="px-btn"
+                          data-size="sm"
+                          data-variant="butter"
+                          href={item.githubUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          <PixelIcon name="doc" size={12} />
+                          {item.githubLabel}
+                        </a>
+                      </div>
+                    </div>
+                  ) : null}
                 </div>
               </article>
             </Reveal>
           ))}
         </div>
       </div>
+
+      {openProject ? (
+        <CaseStudyDialog
+          project={openProject}
+          onClose={() => {
+            play("close");
+            setOpenProject(null);
+          }}
+        />
+      ) : null}
     </section>
   );
 }

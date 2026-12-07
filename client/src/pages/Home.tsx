@@ -9,6 +9,7 @@ import { Projects } from "@/sections/Projects";
 import { Skills } from "@/sections/Skills";
 import { SoftwareProjects } from "@/sections/SoftwareProjects";
 import { Stories } from "@/sections/Stories";
+import { UXProduct } from "@/sections/UXProduct";
 import { useSite } from "@/contexts/SiteContext";
 
 export default function Home() {
@@ -23,6 +24,7 @@ export default function Home() {
       <main id="main" className="flex-1">
         <Hero />
         <About />
+        <UXProduct />
         <Projects />
         <SoftwareProjects />
         <Stories />
