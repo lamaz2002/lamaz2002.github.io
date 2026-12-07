@@ -165,6 +165,38 @@ export function CaseStudyDialog({ project, onClose }: CaseStudyDialogProps) {
                   {project.githubLabel}
                 </a>
               </div>
+              {project.guideUrl && project.prototypeUrl ? (
+                <>
+                  <h4 className="mt-5 flex items-center gap-2 font-display text-[14px] font-extrabold">
+                    <span className="h-2.5 w-2.5 border-2 border-line bg-[var(--coral)]" aria-hidden="true" />
+                    {content.langName === "العربية" ? "مكملات المشروع" : "Project artefacts"}
+                  </h4>
+                  <div className="mt-2 grid gap-2 sm:grid-cols-2">
+                    <a
+                      className="px-btn"
+                      data-size="sm"
+                      data-variant="coral"
+                      href={project.guideUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      <PixelIcon name="doc" size={12} />
+                      {project.guideLabel}
+                    </a>
+                    <a
+                      className="px-btn"
+                      data-size="sm"
+                      data-variant="butter"
+                      href={project.prototypeUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      <PixelIcon name="nodes" size={12} />
+                      {project.prototypeLabel}
+                    </a>
+                  </div>
+                </>
+              ) : null}
             </div>
           </div>
         </PixelWindow>
