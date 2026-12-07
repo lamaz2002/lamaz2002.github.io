@@ -141,23 +141,23 @@ const ar = {
     evidence: [
       {
         title: "وضوح — Wudooh",
-        meta: "مشروع فردي · هاكثون نمكّن للذكاء الاصطناعي",
+        meta: "مشروع فردي · هاكثون نمكّن · MVP",
         description:
-          "اكتشفت مشكلة الخريجين، أجريت نقاشات شبه استبيانية، حللت إعلانات وظيفية، وصممت رحلة تطبيق تقيس الجاهزية لوظيفة محددة.",
+          "حوّلت مشكلة بحث عن وظيفة إلى فرصة منتج: أجريت نقاشات شبه استبيانية مع 5 خريجات، حللت 2–3 إعلانات لكل مسمى، ثم صممت وبنيت MVP عربيًا يقيس الجاهزية ويقترح خطة لسد الفجوات.",
         tags: ["Research", "AI Product", "MVP"],
       },
       {
         title: "CaringHands",
-        meta: "أبحاث تجربة مستخدم · مايو 2023",
+        meta: "UX Research project · مايو 2023",
         description:
-          "صممت ونفذت استبيانًا لطالبات الجامعة، وأجريت جلسات اختبار قابلية الاستخدام، ثم طبقت النتائج على تحسينات متكررة.",
+          "صممت بحثًا يجمع بين الاستبيان واختبار قابلية الاستخدام، ثم ترجمت ملاحظات الطالبات إلى تحسينات متكررة في Figma وJustinmind بدل الاكتفاء بجمع البيانات.",
         tags: ["Survey", "Usability", "Figma"],
       },
       {
         title: "User Experience with AI Agents",
-        meta: "دراسة استبيان · قيد التنفيذ",
+        meta: "دراسة مستقلة · قيد التنفيذ",
         description:
-          "أصمم دراسة استبيان بأسئلة مفتوحة عن توقعات المستخدمين وثقتهم وطريقة مراجعتهم للمخرجات عند استخدام وكلاء الذكاء الاصطناعي.",
+          "أصمم دراسة استبيان بأسئلة مفتوحة لفهم توقعات المستخدمين وثقتهم وطريقة مراجعتهم لمخرجات وكلاء الذكاء الاصطناعي؛ بهدف تحويل ملاحظات الثقة إلى أسئلة بحث قابلة للقياس.",
         tags: ["AI Agents", "Trust", "Open-ended research"],
       },
     ],
@@ -676,23 +676,23 @@ const en: Content = {
     evidence: [
       {
         title: "Wudooh — وضوح",
-        meta: "Solo project · Nmkkn AI Hackathon",
+        meta: "Solo project · Nmkkn Hackathon · MVP",
         description:
-          "Framed a graduate problem, ran informal survey-like conversations, analyzed job ads, and designed a journey that measures readiness for a specific job.",
+          "Turned a graduate job-search pain point into a product opportunity: spoke with 5 graduates, analyzed 2–3 job ads per title, and designed and built an Arabic MVP that measures readiness and recommends a gap-closing plan.",
         tags: ["Research", "AI Product", "MVP"],
       },
       {
         title: "CaringHands",
-        meta: "UX research · May 2023",
+        meta: "UX research project · May 2023",
         description:
-          "Designed and ran a survey for university students, conducted usability sessions, and applied the findings to iterative improvements.",
+          "Combined survey design with usability testing, then translated student feedback into iterative improvements in Figma and Justinmind rather than stopping at data collection.",
         tags: ["Survey", "Usability", "Figma"],
       },
       {
         title: "User Experience with AI Agents",
-        meta: "Survey study · In progress",
+        meta: "Independent study · In progress",
         description:
-          "Designing a survey with open-ended questions about expectations, trust, and review habits when people use AI agents.",
+          "Designing an open-ended survey to understand expectations, trust, and review habits around AI-agent outputs, with the goal of turning trust signals into measurable research questions.",
         tags: ["AI agents", "Trust", "Open-ended research"],
       },
     ],
