@@ -493,15 +493,36 @@
 
   .modal-card {
     width: min(760px, 100%);
+    height: min(86dvh, 900px);
     max-height: min(86vh, 900px);
     display: flex;
+    min-height: 0;
     flex-direction: column;
+    overflow: hidden;
     animation: pop 200ms steps(3, end);
   }
 
+  .modal-card > .px-window {
+    display: flex;
+    min-height: 0;
+    flex: 1;
+    flex-direction: column;
+  }
+
+  .modal-card > .px-window > div:last-child {
+    display: flex;
+    min-height: 0;
+    flex: 1;
+    flex-direction: column;
+  }
+
   .modal-scroll {
+    min-height: 0;
+    flex: 1;
     overflow-y: auto;
     overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-gutter: stable;
   }
 
   .modal-scroll::-webkit-scrollbar {
