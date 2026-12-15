@@ -117,6 +117,20 @@ export function SoftwareProjects() {
                       </div>
                     </div>
                   ) : null}
+                  {!item.caseStudy && item.liveUrl ? (
+                    <div className="mt-auto pt-5">
+                      <a
+                        className="px-btn w-full"
+                        data-variant="teal"
+                        href={item.liveUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        <PixelIcon name="arrow" size={13} />
+                        {item.liveLabel}
+                      </a>
+                    </div>
+                  ) : null}
                 </div>
               </article>
             </Reveal>
