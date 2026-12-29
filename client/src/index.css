@@ -457,6 +457,44 @@
     transform: translate(-3px, -3px);
   }
 
+  .software-project-card {
+    transition:
+      transform 160ms steps(2, end),
+      box-shadow 160ms steps(2, end),
+      background-color 160ms linear;
+  }
+
+  .software-project-card:hover,
+  .software-project-card:focus-within {
+    transform: translate(-3px, -3px);
+    box-shadow: 10px 10px 0 0 var(--shadow);
+    background: var(--paper);
+  }
+
+  .software-project-visual {
+    isolation: isolate;
+    overflow: hidden;
+    background-image:
+      linear-gradient(rgba(36, 28, 51, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(36, 28, 51, 0.08) 1px, transparent 1px);
+    background-size: 16px 16px;
+  }
+
+  .software-project-visual::after {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    content: "";
+    background: repeating-linear-gradient(
+      -45deg,
+      transparent 0,
+      transparent 10px,
+      rgba(255, 251, 240, 0.12) 10px,
+      rgba(255, 251, 240, 0.12) 12px
+    );
+    opacity: 0.7;
+  }
+
   .cert-card {
     transition:
       transform 120ms steps(2, end),
